@@ -32,4 +32,4 @@ Virtual reality training application developed in Unity for Meta Quest.
 
 ## Connect
 
-- LinkedIn: [https://linkedin.com/in/<your-linkedin>](https://www.linkedin.com/in/dublin-smyth/)
+- [LinkedIn](https://www.linkedin.com/in/dublin-smyth/)
