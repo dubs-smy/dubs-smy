@@ -1,4 +1,4 @@
-# Hi, I'm DS 
+# Hi, I'm Dublin Smyth 
 
 I'm a Software Engineer focused on enterprise Java development, backend systems, and full-stack applications.
 
